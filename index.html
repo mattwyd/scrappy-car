@@ -200,11 +200,11 @@
     #offer .subtitle { margin: 0; max-width: none; font-size: .95rem; }
     .hero .calc { margin: 0; max-width: none; box-shadow: none; }
 
+    #offer { max-width: 640px; padding-top: 2.5rem; border-top: 1px solid var(--border); }
     @media (min-width: 960px) {
-      .hero { padding: 4rem var(--pad) 4.5rem; }
-      .hero-grid { grid-template-columns: minmax(0, 1fr) minmax(0, 520px); gap: 4rem; }
-      .hero-copy { padding-top: 1.5rem; }
-      .hero .btn-secondary { display: none; }
+      .hero { padding: 4.5rem var(--pad) 4.5rem; }
+      .hero-grid { gap: 3.5rem; }
+      .hero-copy > p.lead { max-width: 600px; }
     }
 
     /* ── SECTIONS ── */
@@ -358,7 +358,7 @@
   </div>
 </nav>
 
-<!-- HERO: copy on the left, instant offer form on the right (stacks on mobile) -->
+<!-- HERO: copy first, instant offer form stacked below it -->
 <header class="hero" id="home">
   <div class="hero-grid">
     <div class="hero-copy">
