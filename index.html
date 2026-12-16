@@ -221,10 +221,10 @@
     .step a { text-decoration: none; }
 
     /* ── REVIEWS ── */
-    .reviews-head { display: flex; align-items: center; justify-content: center; gap: .5rem; flex-wrap: wrap; margin: -1rem 0 2rem; color: var(--muted); font-size: .9rem; }
+    .reviews-head { display: flex; align-items: center; gap: .5rem; flex-wrap: wrap; margin: -1rem 0 2rem; color: var(--muted); font-size: .9rem; }
     .reviews-head strong { color: var(--white); font-size: 1.05rem; }
     .stars { color: #fbbc04; letter-spacing: 1px; }
-    .reviews-grid { display: grid; gap: 1.25rem; grid-template-columns: repeat(auto-fit, minmax(260px, 340px)); justify-content: center; text-align: left; }
+    .reviews-grid { display: grid; gap: 1.25rem; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); }
     .review-card { margin: 0; padding: 1.5rem; background: var(--bg3); border: 1px solid var(--border); border-radius: var(--radius); display: flex; flex-direction: column; gap: .75rem; }
     .review-card blockquote { margin: 0; color: var(--text); font-size: .95rem; line-height: 1.6; display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 5; line-clamp: 5; overflow: hidden; }
     .review-card.open blockquote { display: block; -webkit-line-clamp: unset; line-clamp: none; overflow: visible; }
@@ -297,6 +297,7 @@
     /* ── CTA BAND ── */
     .cta-band { padding: 3.5rem var(--pad); border-top: 1px solid var(--border); }
     .cta-inner { display: flex; flex-wrap: wrap; gap: 1.5rem 3rem; align-items: center; justify-content: space-between; }
+    .cta-inner > div { flex: 1 1 420px; }
     .cta-band h2 { margin-bottom: .35rem; }
     .cta-band p { color: var(--muted); }
     .phone-big { font-size: clamp(1.6rem, 4vw, 2.4rem); font-weight: 800; color: var(--green); text-decoration: none; line-height: 1; white-space: nowrap; }
@@ -610,7 +611,7 @@
 
 <!-- REVIEWS (real Google reviews, copied word for word from the Google Business Profile, Dec 16 2026) -->
 <section class="alt" id="reviews">
-  <div class="container text-center">
+  <div class="container">
     <h2>What customers say</h2>
     <p class="subtitle">Real reviews from our Google Business Profile.</p>
     <div class="reviews-head"><span class="stars" aria-hidden="true">★★★★★</span><strong>5.0</strong><span>on Google</span></div>
