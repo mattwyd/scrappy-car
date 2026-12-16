@@ -353,13 +353,45 @@
       .hero { padding: 3rem 1rem 2.5rem; }
       .btn-primary, .btn-secondary { width: 100%; justify-content: center; }
     }
+    /* ── Plain look, matching the home page (Dec 2026 restyle) ── */
+    :root { --bg:#111214; --bg2:#17181b; --bg3:#1e2023; --border:#2a2c30; --green-dk:#2fb446; --text:#e6e7e9; --muted:#9a9ca3; --radius:6px; --max:1120px; }
+    body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; -webkit-font-smoothing: antialiased; }
+    nav { background: rgba(17,18,20,.96); backdrop-filter: none; }
+    .nav-logo { letter-spacing: -.02em; }
+    .hero { background: var(--bg); text-align: left; border-bottom: 1px solid var(--border); padding: 3.5rem 1.25rem; }
+    .hero::before { display: none; }
+    .hero > * { max-width: var(--max); margin-left: auto; margin-right: auto; }
+    .hero-badge { display: block; background: none; border: 0; padding: 0; border-radius: 0; color: var(--muted); font-size: .9rem; font-weight: 600; letter-spacing: 0; text-transform: none; margin-bottom: .75rem; }
+    .hero h1 { font-size: clamp(2rem, 4.2vw, 2.9rem); font-weight: 800; line-height: 1.12; letter-spacing: -.02em; }
+    .hero h1 em { color: inherit; }
+    .hero p { margin-left: auto; margin-right: auto; max-width: var(--max); }
+    .hero-btns { justify-content: flex-start; }
+    .btn-primary, .btn-secondary { font-size: 1rem; font-weight: 700; padding: .8rem 1.4rem; box-shadow: none; border-radius: var(--radius); transition: background .2s; }
+    .btn-primary:hover, .btn-secondary:hover { transform: none; box-shadow: none; }
+    .trust-row { justify-content: flex-start; color: var(--text); font-size: .95rem; gap: .5rem 2rem; }
+    .trust-row .dot { display: none; }
+    .trust-row > span::before { content: '✓'; color: var(--green); font-weight: 700; margin-right: .5rem; }
+    .section-label { display: none; }
+    h2 { font-size: clamp(1.5rem, 2.6vw, 2rem); font-weight: 700; letter-spacing: -.01em; }
+    section { padding: 4.5rem 1.25rem; }
+    .services-bg, .areas-bg, .faq-bg { background: var(--bg2); border-top: 1px solid var(--border); border-bottom: 1px solid var(--border); }
+    .service-icon { display: none; }
+    .service-card, .step, .team-card, .city-card { transition: none; }
+    .service-card:hover, .team-card:hover, .city-card:hover { transform: none; }
+    .area-pill { border-radius: var(--radius); }
+    .area-pill.primary { color: var(--text); border-color: var(--border); font-weight: 400; }
+    a.area-pill, a.area-pill.primary { color: var(--green); }
+    .faq-icon { background: none !important; color: var(--muted) !important; font-size: 1.2rem; font-weight: 400; }
+    details[open] { border-color: var(--border); }
+    .cta-band { background: var(--bg); }
+    #scrollTop { background: var(--bg3); color: var(--text); border: 1px solid var(--border); border-radius: var(--radius); box-shadow: none; }
   </style>
 </head>
 <body>
 
 <nav>
   <a href="/" class="nav-logo">Scrappy<span>Car</span></a>
-  <a href="tel:6472044200" class="nav-cta">📞 (647) 204-4200</a>
+  <a href="tel:6472044200" class="nav-cta">(647) 204-4200</a>
 </nav>
 
 <header class="hero">
@@ -367,7 +399,7 @@
   <h1>Car Scrappers<br>in <em>Port Union</em></h1>
   <p>Scrappy Car is a scrap car removal company based right here in Port Union, at 125 Island Rd. We buy scrap and junk cars in any condition, tow them away free, and pay cash on the spot.</p>
   <div class="hero-btns">
-    <a href="tel:6472044200" class="btn-primary">📞 Call Now: (647) 204-4200</a>
+    <a href="tel:6472044200" class="btn-primary">Call (647) 204-4200</a>
     <a href="/#offer" class="btn-secondary">Get an Instant Offer →</a>
   </div>
   <div class="trust-row">
@@ -386,22 +418,18 @@
     <p class="subtitle">Running or not, we take your car off your hands and pay you the same day.</p>
     <div class="services-grid">
       <div class="service-card">
-        <div class="service-icon">📍</div>
         <h3>We're in Port Union</h3>
         <p>Our yard is at 125 Island Rd, M1C, so a pickup anywhere in Port Union is a short trip for our tow truck.</p>
       </div>
       <div class="service-card">
-        <div class="service-icon">💵</div>
         <h3>Cash for Cars</h3>
         <p>Cash in hand when we pick up. No cheques, no waiting, no hidden fees.</p>
       </div>
       <div class="service-card">
-        <div class="service-icon">🚛</div>
         <h3>Free Towing</h3>
         <p>Towing is included in every offer. Nothing comes off your price for it.</p>
       </div>
       <div class="service-card">
-        <div class="service-icon">⚡</div>
         <h3>Same-Day Pickup</h3>
         <p>Get your offer in the morning and the car can often be gone the same day.</p>
       </div>
@@ -498,7 +526,7 @@
     <p class="section-label">Ready to Go?</p>
     <h2>Get Cash for Your Scrap Car in Port Union</h2>
     <p class="subtitle">Free towing. Same-day pickup. Cash on the spot.</p>
-    <a href="tel:6472044200" class="phone-big">📞 (647) 204-4200</a>
+    <a href="tel:6472044200" class="phone-big">(647) 204-4200</a>
     <p style="color:var(--muted);margin-top:1rem;font-size:.875rem;">Open 24 hours, 7 days a week · <a href="/#offer" style="color:var(--green);text-decoration:none;">Or get an instant offer online →</a></p>
   </div>
 </div>
