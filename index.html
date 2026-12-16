@@ -223,6 +223,20 @@
     .service-card h3 { color: var(--white); font-size: 1.1rem; margin-bottom: .4rem; }
     .service-card p { color: var(--muted); font-size: .9rem; }
 
+    /* ── REVIEWS ── */
+    .reviews-sec { border-top: 1px solid var(--border); }
+    .reviews-head { display: flex; align-items: center; gap: .6rem; flex-wrap: wrap; margin: -1.5rem 0 2rem; color: var(--muted); font-size: .9rem; }
+    .reviews-head strong { color: var(--white); font-size: 1.1rem; }
+    .stars { color: #fbbc04; letter-spacing: 2px; }
+    .reviews-grid { display: grid; gap: 1.25rem; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); }
+    .review-card { margin: 0; padding: 1.5rem; background: var(--bg2); border: 1px solid var(--border); border-radius: var(--radius); display: flex; flex-direction: column; gap: .75rem; }
+    .review-card blockquote { margin: 0; color: var(--text); font-size: .92rem; line-height: 1.6; }
+    .review-card figcaption { color: var(--muted); font-size: .85rem; margin-top: auto; }
+    .review-card figcaption b { color: var(--white); }
+    .reviews-more { margin-top: 1.5rem; font-size: .9rem; }
+    .reviews-more a { color: var(--green); text-decoration: none; font-weight: 600; }
+    .reviews-more a:hover { text-decoration: underline; }
+
     /* ── HOW IT WORKS ── */
     .steps { display: grid; gap: 1.5rem; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); counter-reset: step; }
     .step { position: relative; padding: 1.5rem; background: var(--bg2); border: 1px solid var(--border); border-radius: var(--radius); counter-increment: step; }
@@ -695,6 +709,34 @@
         <p>Our driver hands you cash on the spot, takes the keys, and hauls your car away. Done. No waiting, no cheques.</p>
       </div>
     </div>
+  </div>
+</section>
+
+<!-- REVIEWS (real Google reviews, copied word for word from the Google Business Profile, Dec 16 2026) -->
+<section class="reviews-sec" id="reviews">
+  <div class="container">
+    <p class="section-label">Reviews</p>
+    <h2>What Our Customers Say</h2>
+    <p class="subtitle">Real reviews from our Google Business Profile.</p>
+    <div class="reviews-head"><span class="stars" aria-hidden="true">★★★★★</span><strong>5.0</strong><span>on Google</span></div>
+    <div class="reviews-grid">
+      <figure class="review-card">
+        <span class="stars" role="img" aria-label="5 out of 5 stars">★★★★★</span>
+        <blockquote>I spoke to Sean on the phone when I needed my car scrapped last week. He was mega-professional on the phone, and even offered to call around to see if I could get more money for my car from someone who was actually looking for my make and model, which he succeeded in doing! Sean was at my place within minutes of our phone call, and we took care of all the official paperwork before the tow truck arrived on scene in less than a half hour. He was very easy to talk to, and very personable in our interactions. Definitely the best, most efficient towing experience I've ever had. I couldn't recommend Sean enough!</blockquote>
+        <figcaption><b>athan p</b> · Google review</figcaption>
+      </figure>
+      <figure class="review-card">
+        <span class="stars" role="img" aria-label="5 out of 5 stars">★★★★★</span>
+        <blockquote>It was an exceptional service given by the boys. I told them I want to scrap my car and within an hour they were at my place to inspect the car and the price were fair, and cash was given at the same time. Highly recommend.</blockquote>
+        <figcaption><b>Het Patel</b> · Google review</figcaption>
+      </figure>
+      <figure class="review-card">
+        <span class="stars" role="img" aria-label="5 out of 5 stars">★★★★★</span>
+        <blockquote>I am an old lady, and these fine young men were such a pleasure to work with. Showed up to my house looking handsome and professional. They offered me a fair price and really made it easy and were patient. Good job guys!</blockquote>
+        <figcaption><b>Danica Horvat</b> · Google review</figcaption>
+      </figure>
+    </div>
+    <p class="reviews-more"><a href="https://www.google.com/maps?cid=8441751228488661145" target="_blank" rel="noopener">See all reviews on Google →</a></p>
   </div>
 </section>
 
