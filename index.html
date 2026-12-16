@@ -158,8 +158,9 @@
     .nav-links { display: none; gap: 1.5rem; margin-left: auto; }
     .nav-links a { color: var(--muted); text-decoration: none; font-size: .9rem; font-weight: 500; }
     .nav-links a:hover { color: var(--white); }
+    .nav-phone { margin-left: auto; color: var(--text); text-decoration: none; font-size: .9rem; font-weight: 600; white-space: nowrap; }
+    .nav-phone:hover { color: var(--white); }
     .nav-cta {
-      margin-left: auto;
       background: var(--green); color: #000; font-weight: 700;
       padding: .5rem 1rem; border-radius: var(--radius);
       text-decoration: none; font-size: .9rem; white-space: nowrap;
@@ -167,7 +168,7 @@
     .nav-cta:hover { background: var(--green-dk); }
     @media (min-width: 880px) {
       .nav-links { display: flex; }
-      .nav-cta { margin-left: 0; }
+      .nav-phone { margin-left: 0; }
     }
 
     /* ── BUTTONS ── */
@@ -181,31 +182,26 @@
     .btn-secondary { color: var(--text); border: 1px solid var(--border); }
     .btn-secondary:hover { border-color: var(--muted); }
 
-    /* ── HERO (text + offer form side by side on desktop) ── */
-    .hero { border-bottom: 1px solid var(--border); padding: 3rem var(--pad) 3.5rem; }
-    .hero-grid { max-width: var(--max); margin: 0 auto; display: grid; gap: 2.5rem; align-items: start; }
+    /* ── HERO ── */
+    .hero { border-bottom: 1px solid var(--border); padding: 3rem var(--pad) 3rem; }
     .hero-kicker { color: var(--muted); font-size: .9rem; font-weight: 600; margin-bottom: .75rem; }
-    .hero h1 { font-size: clamp(2rem, 4.2vw, 2.9rem); font-weight: 800; line-height: 1.12; letter-spacing: -.02em; margin-bottom: 1rem; }
-    .hero-copy > p.lead { font-size: 1.1rem; color: var(--muted); max-width: 520px; margin-bottom: 1.75rem; }
+    .hero h1 { font-size: clamp(2rem, 4.6vw, 3.1rem); font-weight: 800; line-height: 1.12; letter-spacing: -.02em; margin-bottom: 1rem; max-width: 760px; }
+    .hero .lead { font-size: 1.1rem; color: var(--muted); max-width: 600px; margin-bottom: 1.75rem; }
     .hero-btns { display: flex; gap: .75rem; flex-wrap: wrap; }
-    .trust-list { list-style: none; display: grid; grid-template-columns: repeat(2, minmax(0, max-content)); gap: .5rem 2rem; margin-top: 2rem; font-size: .95rem; color: var(--text); }
-    .trust-list li::before { content: '✓'; color: var(--green); font-weight: 700; margin-right: .5rem; }
-    .hero-rating { margin-top: 1.75rem; font-size: .9rem; color: var(--muted); }
+    .hero .btn-primary { font-size: 1.05rem; padding: .9rem 1.6rem; }
+    .hero-rating { margin-top: 1.5rem; font-size: .95rem; color: var(--muted); }
+    .hero-rating strong { color: var(--white); }
     .hero-rating a { color: var(--muted); }
-    .hero-rating .stars { margin-right: .35rem; }
+    .hero-rating .stars { margin-right: .4rem; }
+    .trust-list { list-style: none; display: flex; flex-wrap: wrap; gap: .5rem 1.75rem; margin-top: 1rem; font-size: .95rem; color: var(--text); }
+    .trust-list li::before { content: '✓'; color: var(--green); font-weight: 700; margin-right: .45rem; }
+    @media (min-width: 960px) { .hero { padding: 4.5rem var(--pad) 4rem; } }
 
-    #offer { padding: 0; background: none; }
-    #offer .offer-head { margin-bottom: 1rem; }
-    #offer h2 { font-size: 1.35rem; margin-bottom: .25rem; }
-    #offer .subtitle { margin: 0; max-width: none; font-size: .95rem; }
-    .hero .calc { margin: 0; max-width: none; box-shadow: none; }
-
-    #offer { max-width: 640px; padding-top: 2.5rem; border-top: 1px solid var(--border); }
-    @media (min-width: 960px) {
-      .hero { padding: 4.5rem var(--pad) 4.5rem; }
-      .hero-grid { gap: 3.5rem; }
-      .hero-copy > p.lead { max-width: 600px; }
-    }
+    /* ── OFFER (main action) ── */
+    .offer-sec .offer-head { text-align: center; margin-bottom: 1.5rem; }
+    .offer-sec .subtitle { margin: 0 auto; }
+    .offer-sec .subtitle a { text-decoration: none; }
+    #offer .calc { max-width: 640px; margin: 0 auto; }
 
     /* ── SECTIONS ── */
     section { padding: 4.5rem var(--pad); }
@@ -213,6 +209,8 @@
     .card { background: var(--bg3); border: 1px solid var(--border); border-radius: var(--radius); }
 
     /* ── HOW IT WORKS ── */
+    .how-sec { padding-top: 3.25rem; padding-bottom: 3.25rem; }
+    .how-sec h2 { margin-bottom: 1.5rem; }
     .steps { list-style: none; display: grid; gap: 1.25rem; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); counter-reset: step; }
     .step { counter-increment: step; padding-top: 1rem; border-top: 2px solid var(--border); }
     .step::before { content: counter(step); display: block; color: var(--green); font-weight: 800; font-size: .95rem; margin-bottom: .4rem; }
@@ -300,8 +298,9 @@
     .cta-inner > div { flex: 1 1 420px; }
     .cta-band h2 { margin-bottom: .35rem; }
     .cta-band p { color: var(--muted); }
-    .phone-big { font-size: clamp(1.6rem, 4vw, 2.4rem); font-weight: 800; color: var(--green); text-decoration: none; line-height: 1; white-space: nowrap; }
-    .phone-big:hover { color: var(--green-dk); }
+    .cta-actions { display: flex; flex-wrap: wrap; align-items: center; gap: .75rem 1.25rem; }
+    .cta-phone { color: var(--text); text-decoration: none; font-weight: 600; white-space: nowrap; }
+    .cta-phone:hover { color: var(--white); }
 
     /* ── FOOTER ── */
     footer { background: #0c0d0e; border-top: 1px solid var(--border); padding: 3rem var(--pad) 1.5rem; }
@@ -337,6 +336,8 @@
       section { padding: 3.25rem var(--pad); }
       .hero { padding: 2.25rem var(--pad) 2.75rem; }
       .hero-btns a { flex: 1 1 100%; }
+      .nav-inner { gap: 1rem; }
+      .nav-cta { padding: .45rem .8rem; }
       .trust-list { grid-template-columns: 1fr 1fr; gap: .4rem 1rem; font-size: .9rem; }
       .team-wrap { padding-bottom: 3.25rem; }
     }
@@ -354,37 +355,61 @@
       <a href="#areas">Service areas</a>
       <a href="#faq">FAQ</a>
     </div>
-    <a href="tel:6472044200" class="nav-cta">(647) 204-4200</a>
+    <a href="tel:6472044200" class="nav-phone">(647) 204-4200</a>
+    <a href="#offer" class="nav-cta">Get offer</a>
   </div>
 </nav>
 
-<!-- HERO: copy first, instant offer form stacked below it -->
+<!-- HERO: one value prop, primary action = instant offer, phone secondary -->
 <header class="hero" id="home">
-  <div class="hero-grid">
-    <div class="hero-copy">
-      <p class="hero-kicker">Scarborough and the GTA</p>
-      <h1>Get Top Cash for Your Junk Car in Scarborough</h1>
-      <p class="lead">Free towing. Same-day pickup. Instant cash on the spot. We buy any car, any condition, anywhere in Scarborough and the GTA.</p>
-      <div class="hero-btns">
-        <a href="tel:6472044200" class="btn-primary">Call (647) 204-4200</a>
-        <a href="#offer" class="btn-secondary">Get an instant offer</a>
-      </div>
-      <ul class="trust-list">
-        <li>Free towing</li>
-        <li>Same-day pickup</li>
-        <li>Cash on the spot</li>
-        <li>Any condition</li>
-        <li>Locally owned</li>
-      </ul>
-      <p class="hero-rating"><span class="stars" aria-hidden="true">★★★★★</span>5.0 on <a href="#reviews">Google reviews</a></p>
+  <div class="container hero-copy">
+    <p class="hero-kicker">Scarborough and the GTA</p>
+    <h1>Get Top Cash for Your Junk Car in Scarborough</h1>
+    <p class="lead">Free towing. Same-day pickup. Instant cash on the spot. We buy any car, any condition, anywhere in Scarborough and the GTA.</p>
+    <div class="hero-btns">
+      <a href="#offer" class="btn-primary">Get my instant offer</a>
+      <a href="tel:6472044200" class="btn-secondary">Call (647) 204-4200</a>
     </div>
+    <p class="hero-rating"><span class="stars" aria-hidden="true">★★★★★</span><strong>5.0</strong> on <a href="#reviews">Google reviews</a></p>
+    <ul class="trust-list">
+      <li>Free towing</li>
+      <li>Same-day pickup</li>
+      <li>Cash on the spot</li>
+      <li>Any condition</li>
+      <li>Licensed and insured</li>
+      <li>Locally owned</li>
+    </ul>
+  </div>
+</header>
 
-    <!-- INSTANT OFFER (ported from carca.sh; logic in offer.js, styles in offer.css) -->
-    <div id="offer">
-      <div class="offer-head">
-        <h2>Get an instant offer</h2>
-        <p class="subtitle">Rather not call? Tell us what you've got and get a cash offer in under a minute. Free towing is always included.</p>
+<!-- HOW IT WORKS -->
+<section id="how-it-works" class="how-sec">
+  <div class="container">
+    <h2>How it works</h2>
+    <div class="steps">
+      <div class="step">
+        <h3>Get your offer</h3>
+        <p>Fill in the form below or call <a href="tel:6472044200">(647) 204-4200</a>. Tell us the year, make, model and condition, and you get an instant cash offer.</p>
       </div>
+      <div class="step">
+        <h3>Schedule pickup</h3>
+        <p>Like the offer? Pick an evening that works for you, right on the site. We send a tow truck to your location, completely free.</p>
+      </div>
+      <div class="step">
+        <h3>Get paid</h3>
+        <p>Our driver hands you cash on the spot, takes the keys, and hauls your car away. Done. No waiting, no cheques.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- INSTANT OFFER (ported from carca.sh; logic in offer.js, styles in offer.css). The page's main action. -->
+<section class="alt offer-sec" id="offer">
+  <div class="container">
+    <div class="offer-head">
+      <h2>Get your instant cash offer</h2>
+      <p class="subtitle">Takes about a minute. Free towing is always included. Rather talk? Call <a href="tel:6472044200">(647) 204-4200</a>.</p>
+    </div>
 
     <div class="calc" id="calc">
       <div class="calc-steps" id="calcSteps">
@@ -581,29 +606,6 @@
           <div class="cthumbs" id="photoThumbs"></div>
         </div>
         <p class="cdone-sub">In a hurry? Call <a href="tel:6472044200">(647) 204-4200</a>.</p>
-      </div>
-      </div>
-    </div>
-  </div>
-</header>
-
-<!-- HOW IT WORKS -->
-<section id="how-it-works">
-  <div class="container">
-    <h2>How it works</h2>
-    <p class="subtitle">Three steps from call to cash.</p>
-    <div class="steps">
-      <div class="step">
-        <h3>Call us</h3>
-        <p>Call <a href="tel:6472044200">(647) 204-4200</a> and tell us about your car: year, make, model, and condition. We'll give you an instant cash offer over the phone.</p>
-      </div>
-      <div class="step">
-        <h3>Schedule pickup</h3>
-        <p>Like the offer? Pick an evening that works for you, right on the site. We send a tow truck to your location, completely free.</p>
-      </div>
-      <div class="step">
-        <h3>Get paid</h3>
-        <p>Our driver hands you cash on the spot, takes the keys, and hauls your car away. Done. No waiting, no cheques.</p>
       </div>
     </div>
   </div>
@@ -820,7 +822,10 @@
       <h2>Ready to sell your car?</h2>
       <p>Free towing, same-day pickup and instant payment across Scarborough and the GTA. Available 7 days a week.</p>
     </div>
-    <a href="tel:6472044200" class="phone-big">(647) 204-4200</a>
+    <div class="cta-actions">
+      <a href="#offer" class="btn-primary">Get my instant offer</a>
+      <a href="tel:6472044200" class="cta-phone">or call (647) 204-4200</a>
+    </div>
   </div>
 </div>
 
